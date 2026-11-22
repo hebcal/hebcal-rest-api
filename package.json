@@ -29,7 +29,7 @@
   },
   "homepage": "https://hebcal.github.io/api/rest-api/",
   "dependencies": {
-    "@hebcal/core": "^6.16.0",
+    "@hebcal/core": "^6.16.1",
     "@hebcal/hdate": "^0.23.1",
     "@hebcal/leyning": "^10.1.0"
   },
@@ -48,13 +48,13 @@
   },
   "license": "BSD-2-Clause",
   "devDependencies": {
-    "@hebcal/learning": "^6.13.1",
-    "@hebcal/locales": "^6.7.0",
+    "@hebcal/learning": "^6.13.2",
+    "@hebcal/locales": "^7.0.0",
     "@types/node": "^26.6.6",
     "gettext-parser": "^10.0.0",
-    "oxlint": "^1.93.0",
-    "prettier": "^3.9.10",
+    "oxlint": "^1.94.0",
+    "prettier": "^3.10.1",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.1"
   }
 }

@@ -724,3 +724,15 @@ test('swords-of-iron-war-memorial-day', () => {
   };
   expect(apiObj).toEqual(expected);
 });
+
+test('daily learning on Rosh Chodesh has no leyning', () => {
+  const ev = HebrewCalendar.calendar({
+    start: new Date(2026, 3, 18),
+    end: new Date(2026, 3, 18),
+    noHolidays: true,
+    dailyLearning: {psalms: true},
+  })[0];
+  expect(ev.getDate().getDate()).toBe(1); // 1 Iyyar
+  const obj = eventToClassicApiObject(ev, {}, true);
+  expect(obj.leyning).toBeUndefined();
+});

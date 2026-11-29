@@ -233,7 +233,9 @@ export function eventToClassicApiObject(
     }
   }
   if (!candles) {
-    if (leyning) {
+    // A daily-learning reading is not a holiday: on Rosh Chodesh it would
+    // otherwise be given the day's Torah reading.
+    if (leyning && !ev.hasFlag('DAILY_LEARNING') && !ev.hasFlag('NACH_YOMI')) {
       const il = options.il;
       const isParsha = ev.hasFlag('PARSHA_HASHAVUA');
       const reading = isParsha

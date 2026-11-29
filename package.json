@@ -1,6 +1,6 @@
 {
   "name": "@hebcal/rest-api",
-  "version": "7.3.3",
+  "version": "7.3.4",
   "author": "Michael J. Radwin (https://github.com/mjradwin)",
   "keywords": [
     "hebcal"
@@ -50,11 +50,11 @@
   "devDependencies": {
     "@hebcal/learning": "^6.13.2",
     "@hebcal/locales": "^7.0.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "gettext-parser": "^10.0.0",
-    "oxlint": "^1.94.0",
+    "oxlint": "^1.95.0",
     "prettier": "^3.10.1",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }

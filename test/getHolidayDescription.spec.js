@@ -13,7 +13,7 @@ test('getHolidayDescription-firstSentence', () => {
 test('getHolidayDescription-ykk', () => {
   const ev = new HolidayEvent(new HDate(29, 'Tevet', 5784), 'Yom Kippur Katan', flags.MINOR_FAST);
   const s = getHolidayDescription(ev);
-  expect(s).toBe('Minor day of atonement occurring monthly on the day preceeding each Rosh Chodesh');
+  expect(s).toBe('Minor day of atonement occurring monthly on the day preceding each Rosh Chodesh');
 });
 
 test('getHolidayDescription-erev-ykk', () => {

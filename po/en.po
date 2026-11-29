@@ -48,7 +48,7 @@ msgid "MEMO:Jabotinsky Day"
 msgstr "Commemorates the life and vision of Zionist leader Ze’ev Jabotinsky"
 
 msgid "MEMO:Lag BaOmer"
-msgstr "33rd day of counting the Omer. The holiday is a temporary break from the semi-mourning period the counting of the Omer. Practices include lighting bonfires, getting haircuts, and Jewish weddings"
+msgstr "33rd day of counting the Omer. The holiday is a temporary break from the semi-mourning period of the counting of the Omer. Practices include lighting bonfires, getting haircuts, and Jewish weddings"
 
 msgid "MEMO:Leil Selichot"
 msgstr "Prayers for forgiveness in preparation for the High Holidays"
@@ -105,7 +105,7 @@ msgid "MEMO:Rosh Chodesh Adar I"
 msgstr "Start of month of Adar I (on leap years) on the Hebrew calendar. Adar I (אֲדָר א׳) is the 6th month of the civil Hebrew year and the 12th month of the biblical Hebrew year. It has 30 days, occurs only on leap years, and corresponds to February or March on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
 
 msgid "MEMO:Rosh Chodesh Adar II"
-msgstr "Start of month of Adar II (on leap years) on the Hebrew calendar. Adar II (אֲדָר ב׳), sometimes “Adar Bet” or “Adar Sheni”, is the 7th month of the civil Hebrew year and the 13th month of the Hebrew year. It has 29 days, occurs only on leap years, and corresponds to February or March on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
+msgstr "Start of month of Adar II (on leap years) on the Hebrew calendar. Adar II (אֲדָר ב׳), sometimes “Adar Bet” or “Adar Sheni”, is the 7th month of the civil Hebrew year and the 13th month of the biblical Hebrew year. It has 29 days, occurs only on leap years, and corresponds to February or March on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
 
 msgid "MEMO:Rosh Hashana"
 msgstr "The Jewish New Year. Also spelled Rosh Hashanah"
@@ -213,7 +213,7 @@ msgid "MEMO:Yom Kippur"
 msgstr "Day of Atonement. The holiest day of the year in Judaism, traditionally observed with a 25-hour period of fasting and intensive prayer"
 
 msgid "MEMO:Yom Kippur Katan"
-msgstr "Minor day of atonement occurring monthly on the day preceeding each Rosh Chodesh"
+msgstr "Minor day of atonement occurring monthly on the day preceding each Rosh Chodesh"
 
 msgid "MEMO:Yom Yerushalayim"
 msgstr "Jerusalem Day. Commemorates the re-unification of Jerusalem in 1967"

@@ -57,7 +57,7 @@ const LOC_FIELDS = [
 
 /**
  * Metadata that GeoNames-backed lookups attach to a `Location`. Not all of
- * these are declared on `Location` itself (and `elevation` is `protected`).
+ * these are declared on `Location` itself.
  */
 type LocationExtras = Partial<
   Pick<LocationPlainObj, (typeof LOC_FIELDS)[number]>

@@ -2,7 +2,7 @@ import {HDate, gematriya, isoDateString} from '@hebcal/hdate';
 import {Zmanim} from '@hebcal/core/dist/esm/zmanim';
 import type {Event} from '@hebcal/core/dist/esm/event';
 import {version} from '@hebcal/core/dist/esm/pkgVersion';
-import {Locale} from '@hebcal/core/dist/esm/locale';
+import {Locale} from '@hebcal/hdate';
 import type {MoladEvent} from '@hebcal/core/dist/esm/molad';
 import type {OmerEvent} from '@hebcal/core/dist/esm/omer';
 import type {TimedEvent} from '@hebcal/core/dist/esm/TimedEvent';

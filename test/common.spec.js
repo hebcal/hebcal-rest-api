@@ -3,8 +3,14 @@ import {
   getDownloadFilename, getCalendarTitle, getEventCategories,
   shouldRenderBrief} from '../src/common';
 import {Event, flags} from '@hebcal/core/dist/esm/event';
-import {HebrewCalendar, Location, HDate, HolidayEvent,
-  HebrewDateEvent, TimedEvent} from '@hebcal/core';
+import {
+  HebrewCalendar,
+  Location,
+  HolidayEvent,
+  HebrewDateEvent,
+  TimedEvent,
+} from '@hebcal/core';
+import {HDate} from '@hebcal/hdate';
 import {DafYomiEvent} from '@hebcal/learning';
 
 test('getDownloadFilename', () => {

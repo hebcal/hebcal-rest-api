@@ -1,7 +1,12 @@
 /* eslint-disable max-len */
 import {expect, test} from 'vitest';
-import {HebrewCalendar, Location, HDate, HebrewDateEvent,
-  OmerEvent} from '@hebcal/core';
+import {
+  HebrewCalendar,
+  Location,
+  HebrewDateEvent,
+  OmerEvent,
+} from '@hebcal/core';
+import {HDate} from '@hebcal/hdate';
 import {YerushalmiYomiEvent, DafYomiEvent, MishnaYomiEvent} from '@hebcal/learning';
 import {eventToCsv, eventsToCsv} from '../src/csv';
 

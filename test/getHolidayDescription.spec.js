@@ -1,5 +1,6 @@
 import {expect, test} from 'vitest';
-import {Event, flags, HDate, HolidayEvent, ParshaEvent} from '@hebcal/core';
+import {Event, flags, HolidayEvent, ParshaEvent} from '@hebcal/core';
+import {HDate} from '@hebcal/hdate';
 import {getHolidayDescription} from '../src/holiday';
 
 test('getHolidayDescription-firstSentence', () => {

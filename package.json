@@ -1,13 +1,13 @@
 {
   "name": "@hebcal/rest-api",
-  "version": "7.3.5",
+  "version": "7.4.0",
   "author": "Michael J. Radwin (https://github.com/mjradwin)",
   "keywords": [
     "hebcal"
   ],
   "description": "Jewish holidays and Hebrew calendar as plain JSON objects and CSV export",
   "engines": {
-    "node": ">= 18.0.0"
+    "node": ">= 24"
   },
   "module": "./dist/esm/index.js",
   "typings": "dist/esm/index.d.ts",
@@ -29,9 +29,9 @@
   },
   "homepage": "https://hebcal.github.io/api/rest-api/",
   "dependencies": {
-    "@hebcal/core": "^6.17.0",
-    "@hebcal/hdate": "^0.23.1",
-    "@hebcal/leyning": "^10.1.1"
+    "@hebcal/core": "^7.0.0",
+    "@hebcal/hdate": "^0.24.0",
+    "@hebcal/leyning": "^10.2.0"
   },
   "scripts": {
     "po2json": "node ./po2json.js po/en.po po/he.po",
@@ -48,13 +48,13 @@
   },
   "license": "BSD-2-Clause",
   "devDependencies": {
-    "@hebcal/learning": "^6.13.2",
-    "@hebcal/locales": "^7.0.0",
-    "@types/node": "^26.6.11",
-    "gettext-parser": "^10.0.0",
-    "oxlint": "^1.95.0",
-    "prettier": "^3.10.1",
-    "typescript": "^7.0.2",
+    "@hebcal/learning": "^6.14.0",
+    "@hebcal/locales": "^7.1.0",
+    "@types/node": "^26.6.12",
+    "gettext-parser": "^10.0.4",
+    "oxlint": "^1.100.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   }
 }

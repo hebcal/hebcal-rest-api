@@ -292,7 +292,7 @@ export function eventToClassicApiObject(
       hour: m.getHour(),
       minutes: m.getMinutes(),
       chalakim: m.getChalakim(),
-      instant: m.getInstant().toInstant().toJSON(),
+      instant: m.getInstant().toJSON(),
     };
   }
   if ((options.heDateParts && !timed) || ev.hasFlag('HEBREW_DATE')) {

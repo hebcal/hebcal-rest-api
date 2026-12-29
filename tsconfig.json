@@ -3,9 +3,8 @@
     "types": [],
     "esModuleInterop": true,
     "target": "es2023",
-    // `dom` supplies URL; `esnext.temporal` supplies the Temporal namespace
-    // that the @hebcal/core and @hebcal/noaa declarations reference.
-    "lib": ["es2023", "dom", "esnext.temporal"],
+    // `dom` supplies URL.
+    "lib": ["es2023", "dom"],
     "module": "nodenext",
     "moduleResolution": "nodenext",
     "strict": true,

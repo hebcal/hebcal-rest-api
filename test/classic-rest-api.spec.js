@@ -607,7 +607,7 @@ test('molad', () => {
       hour: 3,
       minutes: 51,
       chalakim: 17,
-      instant: '2022-03-03T01:31:00.17Z',
+      instant: '2022-03-03T01:31:00.170Z',
     },
   }, {
     title: 'Molad Nisan: Friday, 16:36',
